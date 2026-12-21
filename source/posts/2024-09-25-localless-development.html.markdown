@@ -1,5 +1,5 @@
 ---
-title: "Localless Development with GitHub Codespaces"
+title: "Localless Development"
 date: 2024-09-25 20:20 UTC
 ---
 
